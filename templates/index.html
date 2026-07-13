@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopSphere</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <nav>
+        <h2>🛒 ShopSphere</h2>
+
+        <a href="#">Home</a>
+        <a href="#">Products</a>
+        <a href="#">Categories</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+        
+        <a href="/login">
+            <button>Login</button>
+        </a>
+
+        <a href="/register">
+            <button>Register</button>
+        </a>
+    </nav>
+
+    <h1>Welcome to ShopSphere</h1>
+
+    <p>Your One-Stop Shopping Destination</p>
+<a href="#products">
+    <button>Shop Now</button>
+</a>
+    <h2>Featured Products</h2>
+
+<div class="products" id="products">
+
+    <div class="card">
+        <img src="{{ url_for('static', filename='images/phone.jpg') }}" alt="Smartphone">
+        <h3>Smartphone</h3>
+    <a href="/buy">
+        <button>Buy Now</button>
+    </a>
+    </div>
+
+    <div class="card">
+        <img src="{{ url_for('static', filename='images/laptop.jpg') }}" alt="Laptop">
+        <h3>Laptop</h3>
+        <p>₹55,000</p>
+    <a href="/buy">
+        <button>Buy Now</button>
+    </a>
+    </div>
+
+    <div class="card">
+        <img src="{{ url_for('static', filename='images/watch.jpg') }}" alt="Smart Watch">
+        <h3>Smart Watch</h3>
+        <p>₹5,000</p>
+    <a href="/buy">
+        <button>Buy Now</button>
+    </a>
+    </div>
+
+</div>
+<section id="about">
+    <h2>About ShopSphere</h2>
+    <p>ShopSphere is an online shopping platform that offers quality products at affordable prices.</p>
+</section> 
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: shopsphere@gmail.com</p>
+    <p>Phone: +91 9876543210</p>
+</section>
+<section class="about">
+    <h2>About ShopSphere</h2>
+    <p>ShopSphere is an online shopping platform where users can explore and purchase electronics, fashion, and more at affordable prices.</p>
+</section>
+
+<section class="contact">
+    <h2>Contact Us</h2>
+    <p>Email: support@shopsphere.com</p>
+    <p>Phone: +91 9876543210</p>
+</section>
+
+<footer>
+    <p>© 2026 ShopSphere. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
